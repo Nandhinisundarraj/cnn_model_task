@@ -2,21 +2,21 @@ This project implements a Convolutional Neural Network (CNN) model for handwritt
 
 The project demonstrates fundamental deep learning concepts such as:
 
-Convolutional layers
-Pooling layers
-Activation functions
-Flattening
-Fully connected layers
+1.Convolutional layers
+2.Pooling layers
+3.Activation functions
+4.Flattening
+5.Fully connected layers
 
 The model is built using TensorFlow.
 
 The CNN model contains:
 
-Conv2D Layer
-MaxPooling2D Layer
-Flatten Layer
-Dense Hidden Layer
-Output Layer with Softmax activation
+1.Conv2D Layer
+2.MaxPooling2D Layer
+3.Flatten Layer
+4.Dense Hidden Layer
+5.Output Layer
 
 Architecture Flow:
 
